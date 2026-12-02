@@ -1022,8 +1022,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31879cf86b7127e40ba0715f340e2e6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStateMachine
-  agent: {fileID: 0}
-  patrolPoints: []
+  agent: {fileID: 1807103059}
+  patrolPoints:
+  - {fileID: 422330100}
+  - {fileID: 1379936289}
+  - {fileID: 170878125}
+  - {fileID: 272154293}
   player: {fileID: 363286474}
   detectRadius: 8
   loseRadius: 12

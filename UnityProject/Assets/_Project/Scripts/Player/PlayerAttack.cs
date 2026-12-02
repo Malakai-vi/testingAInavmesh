@@ -24,20 +24,11 @@ public class PlayerAttack : MonoBehaviour
             return;
         }
 
-        // Support both FSM (M1) and BT (M2) enemies
-        EnemyFSM fsm = target.GetComponent<EnemyFSM>();
-        if (fsm != null)
+        EnemyStateMachine customEnemy = target.GetComponent<EnemyStateMachine>();
+        if (customEnemy != null)
         {
-            Debug.Log($"PlayerAttack: Hit FSM enemy! Damage={attackDamage}");
-            fsm.TakeDamage(attackDamage);
-            return;
-        }
-
-        EnemyBT bt = target.GetComponent<EnemyBT>();
-        if (bt != null)
-        {
-            Debug.Log($"PlayerAttack: Hit BT enemy! Damage={attackDamage}");
-            bt.TakeDamage(attackDamage);
+            Debug.Log($"PlayerAttack: Hit EnemyStateMachine! Damage={attackDamage}");
+            customEnemy.TakeDamage(attackDamage);
             return;
         }
     }

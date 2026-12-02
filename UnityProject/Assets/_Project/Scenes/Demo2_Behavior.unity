@@ -807,7 +807,7 @@ GameObject:
   - component: {fileID: 1807103059}
   - component: {fileID: 1807103064}
   - component: {fileID: 1807103066}
-  - component: {fileID: 1807103065}
+  - component: {fileID: 1807103067}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Enemy
@@ -959,27 +959,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &1807103065
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1807103057}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 894f9149fe6d0fd4d8e6bb0a143d361e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyBT
-  sightRange: 15
-  sightAngle: 90
-  attackRange: 2
-  patrolSpeed: 2
-  chaseSpeed: 3
-  patrolRadius: 10
-  patrolWaitTime: 1
-  attackCooldown: 1.5
-  maxHealth: 100
 --- !u!114 &1807103066
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1031,6 +1010,27 @@ MonoBehaviour:
           m_Value1: 3314387335258613221
         Name: Player
         m_Value: {fileID: 0}
+--- !u!114 &1807103067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1807103057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31879cf86b7127e40ba0715f340e2e6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStateMachine
+  agent: {fileID: 0}
+  patrolPoints: []
+  player: {fileID: 363286474}
+  detectRadius: 8
+  loseRadius: 12
+  attackRadius: 2
+  chaseUpdateInterval: 0.2
+  attackInterval: 1.5
+  health: 100
 --- !u!1 &1882640853
 GameObject:
   m_ObjectHideFlags: 0
